@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-bar">
+            <input type="text" id="city-input" placeholder="Enter city name">
+            <button id="search-btn">Search</button>
+        </div>
+        <div class="loading" id="loading">Loading...</div>
+        <div class="error" id="error">City not found. Please try again.</div>
+        <div class="weather-card" id="weather-card">
+            <div class="weather-icon" id="weather-icon">☀️</div>
+            <div class="temperature" id="temperature">--°C</div>
+            <div class="condition" id="condition">Sunny</div>
+            <div class="details">
+                <div>Humidity: <span id="humidity">--%</span></div>
+                <div>Wind: <span id="wind">-- m/s</span></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
